@@ -1,6 +1,4 @@
-The CLTK takes an inclusive attitude of what constitutes a 'Classical' language.
-
-As a provisional start to the languages which the CLTK can and should cover, the following list has been borrowed from Wikipedia's [Classical language page](http://en.wikipedia.org/wiki/Classical_language).
+The CLTK takes an inclusive attitude of what constitutes a 'Classical' language. As a provisional list of the languages which the CLTK can and should cover, the following has been borrowed from Wikipedia's [Classical language page](http://en.wikipedia.org/wiki/Classical_language).
 
 * Classical Sumerian (literary language of Sumer, c. 26th to 23rd centuries BC)
 * Middle Egyptian (literary language of Ancient Egypt from c. the 20th century BC to the 4th century AD)
