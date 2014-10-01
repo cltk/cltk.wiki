@@ -1,6 +1,6 @@
 # Greek
 Covering Modern and Ancient:
-* http://nlp.cs.aueb.gr/software.html (list of resources for Modern)
+* http://nlp.cs.aueb.gr/software.html (list of resources for Modern; see v. 2.2a of POS tagger)
 * http://www.derose.net/steve/writings/dissertation/Diss.1.Introduction.html (1990 dissertation tagging Koine
 * http://php-nlp-tools.com/blog/category/greek-pos-tagger/ (Modern, tagger in PHP, based on Koleli 2011)
 * http://nlp.cs.aueb.gr/theses/ekoleli_final_report.pdf (Koleli's 2011 thesis)
