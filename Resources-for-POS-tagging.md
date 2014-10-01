@@ -1,0 +1,11 @@
+# Greek
+Covering Modern and Ancient:
+* http://nlp.cs.aueb.gr/software.html (list of resources for Modern)
+* http://www.derose.net/steve/writings/dissertation/Diss.1.Introduction.html (1990 dissertation tagging Koine
+* http://php-nlp-tools.com/blog/category/greek-pos-tagger/ (Modern, tagger in PHP, based on Koleli 2011)
+* http://nlp.cs.aueb.gr/theses/ekoleli_final_report.pdf (Koleli's 2011 thesis)
+* http://www.aclweb.org/aclwiki/index.php?title=Resources_for_Greek (Wiki list)
+* http://arxiv.org/pdf/cs/9906019.pdf (research paper on Modern, using "Transformation-Based Error-Driven learning for resolving part-of-speech ambiguity")
+* http://i-publisher.atlasproject.eu/atlas/documentation/chapter_details_v2/en/chapter_details_v2.html?k_211a4d10-d142-4e4d-98fe-b0caa7426130=5cc6e9f8-96d7-4086-a653-66e482c499c0&kl=4.language%20processing%20chains&ci=830da761-d36e-4817-b6c4-6df2b7c8c56b (Modern, k-nearest neighbor classifier, a part of [ATLAS project](http://www.atlasproject.eu/))
+* http://nlp.ilsp.gr/nlp/ICGL2011_Prokopidis_etal.pdf (Modern, both  machine learning algorithms and rule-based approaches) See §3 (p. 3) for POS tag style. [Tagset examples here](http://nlp.ilsp.gr/nlp/tagset_examples/tagset_en/).
+* 
