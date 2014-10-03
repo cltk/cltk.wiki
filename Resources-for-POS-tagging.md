@@ -1,3 +1,6 @@
+# Multilingual
+* Petrov, Das, McDonald universal POS tagsets (includes Greek): https://code.google.com/p/universal-pos-tags/ (code); http://arxiv.org/abs/1104.2086 (paper); https://github.com/nltk/nltk/blob/master/nltk/tag/mapping.py (some nltk code)
+
 # Greek
 Covering Modern and Ancient:
 * http://nlp.cs.aueb.gr/software.html (list of resources for Modern; see v. 2.2a of POS tagger)
