@@ -3,6 +3,7 @@
 
 # Greek
 Covering Modern and Ancient:
+* Perseus DL's guidelines: http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf
 * http://nlp.cs.aueb.gr/software.html (list of resources for Modern; see v. 2.2a of POS tagger)
 * http://www.derose.net/steve/writings/dissertation/Diss.1.Introduction.html (1990 dissertation tagging Koine
 * http://php-nlp-tools.com/blog/category/greek-pos-tagger/ (Modern, tagger in PHP, based on Koleli 2011)
