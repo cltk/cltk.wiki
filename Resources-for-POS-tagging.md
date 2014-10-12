@@ -15,3 +15,6 @@ Covering Modern and Ancient:
 * [AUEB’s Greek Part-Of-Speech Tagger](nlp.cs.aueb.gr/). [Direct download of software (Java) and info (tagger uses k-nearest neighbors)](http://nlp.cs.aueb.gr/software_and_datasets/AUEB_Greek_POS_tagger.tar.gz).
 * https://www.hackerspace.gr/wiki/images/NLP_Tools.pdf (thorough slideshow, overview)
 * http://www.dblab.upatras.gr/gr/GlwssikiTexnologia.html (misc. resources)
+
+# Latin
+* Intex Thomisticus: http://www.sfs.uni-tuebingen.de/en/ascl/resources/corpora/index-thomisticus-treebank.html
