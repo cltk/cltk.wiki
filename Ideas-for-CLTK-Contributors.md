@@ -1,5 +1,7 @@
 CLTK contributors generally have some knowledge of at least one Classical language and also of the Python programming language. The following lists consist of project ideas for contributors who skew in one direction or the other.
 
+Beyond these lists, you can also find project ideas on the [CLTK issue board](https://github.com/kylepjohnson/cltk/issues).
+
 ### More natural language, less Python
 * Take a lead linguistic role for language! See the [[list of Classical languages]] for more.
 * Improve the [Betacode translator for Ancient Greek](https://github.com/kylepjohnson/cltk/blob/master/cltk/corpus/classical_greek/beta_to_unicode.py). See notes in the file for more.
