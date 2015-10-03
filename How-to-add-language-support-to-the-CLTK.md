@@ -24,7 +24,7 @@ At a minimum, `name`, `location`, `type`, and `path` are required. (Note that I 
 * Import the new Hebrew `corpora.py` into `importer.py`, at the top of the file: `from cltk.corpus.greek.corpora import HEBREW_CORPORA`.
 * Create a new repository on your own account for the new corpus ([directions](https://help.github.com/articles/create-a-repo/)). For examples of what these repositories can look like, see the various CLTK repositories at: https://github.com/cltk
 * Once your corpus is now available on GitHub, you can make the `.tar.gz` file which CLTK users will use to download it. For example, if the corpus files are in a directory called `special_hebrew_corpus`, you would create the tar with the command: `cd special_hebrew_corpus && tar -zcvf ../special_hebrew_corpus.tar.gz * && cd ..`. This ensures that the compressed folder will expand all of its files into its current directory.
-* To find the download `path` for `corpora.py`, add your username and repository name to this URL: 'https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/<YOUR_CORPUS_REPOSITORY_NAME>/master/special_hebrew_corpus.tar.gz'
+* To find the download `path` for `corpora.py`, add your username and repository name to this URL: `https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/<YOUR_CORPUS_REPOSITORY_NAME>/master/special_hebrew_corpus.tar.gz`
 * To test your work: from within your CLTK repository, make and activate a new virtual environment. Then
 ``` shell
 pip install cltk
