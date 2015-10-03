@@ -1,4 +1,5 @@
 # Multilingual
+* [Lapos](http://www.researchgate.net/publication/280878677_Lexicon-assisted_tagging_and_lemmatization_in_Latin_A_comparison_of_six_taggers_and_two_lemmatization_methods)
 * Petrov, Das, McDonald universal POS tagsets (includes Greek): https://code.google.com/p/universal-pos-tags/ (code); http://arxiv.org/abs/1104.2086 (paper); https://github.com/nltk/nltk/blob/master/nltk/tag/mapping.py (some nltk code)
 
 # Greek
