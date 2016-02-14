@@ -1,11 +1,11 @@
-The core CLTK project is intended to be relatively easy to extend. In most cases, following the examples of what has been done for Greek or Latin will be sufficient guide.
+Adding a new corpus to the CLTK is easy. Full instructions follow.
 
-# Fork and clone source
-* Fork the CLTK in GitHub ([directions](https://guides.github.com/activities/forking/#fork)).
+# Fork and clone core CLTK software
+* [Fork the CLTK](https://github.com/cltk/cltk/fork) ([about forking on GitHub](https://guides.github.com/activities/forking/#fork)).
 * Clone your newly cloned repository ([directions](https://guides.github.com/activities/forking/#clone)).
 
-# Add a corpus
-The following directions show how to add a corpus for, for example, Hebrew.
+# Adding a Git-backed corpus to GitHub
+As an example, the following directions show how to add a Hebrew corpus.
 * Within your local CLTK directory, make the directory `cltk/corpus/hebrew`.
 * Make the empty file `cltk/corpus/hebrew/__init__.py`.
 * Make the file `cltk/corpus/hebrew/corpora.py`.
