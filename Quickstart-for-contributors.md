@@ -7,7 +7,11 @@ Git is an essential coordination tool the CLTK Organization uses in several plac
 * [Good Resources for Learning Git and GitHub](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
 * [Github Desktop](https://desktop.github.com/)
 
-# Getting, modifying, and contributing CLTK source
+
+# Communicate
+It is best practice to reach out the team before embarking on a fix, especially if what you plan on doing is not trivial. Those who have more acquaintance with the toolkit and its history might have helpful insights about how best to get the job done. Also, if you task may take a little while, you'll have "dibs" on it, so others will know to work on something else. Post on the [issues tracker](https://github.com/cltk/cltk/issues) or [reach out to the admin](kyle@kyle-p-johnson.com).
+
+# Get, modify, and merge CLTK source
 
 * [Fork CLTK](https://github.com/cltk/cltk/fork) into your own user account
 * Clone fork onto your local computer
