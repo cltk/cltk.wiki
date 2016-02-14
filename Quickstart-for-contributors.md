@@ -16,6 +16,7 @@ It is best practice to reach out the team before embarking on a fix, especially 
 * [Fork CLTK](https://github.com/cltk/cltk/fork) into your own user account
 * Clone fork onto your local computer
 * Write your new code. [PyCharm](https://www.jetbrains.com/pycharm/download/) is a popular choice, though many other available, too.
+* Check style. It is strongly advised to use the Pylint linter on anything that you write, to make sure that it is reasonably "Pythonic". There is no minimum score requirement, but we generally like to see code with a score of 5 and above.
 * Write tests (`cltk/tests`). A minimal goal is to write at least one test for each new function.
 * Write docs (`docs`). Note that the template syntax here is reStructuredText, not Markdown
 * Run all tests (with `$ nosetests`) to confirm you didn't break anything.
