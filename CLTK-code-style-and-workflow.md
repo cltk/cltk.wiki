@@ -3,9 +3,9 @@ Python is known for its standards-based style: "There should be one-- and prefer
 What follow are some practical, somewhat opinionated guidelines for contributors to go by, if one has any uncertainty in the process of contributing to the CLTK.
 
 ## Style
+* [Keep it simple](https://en.wikipedia.org/wiki/KISS_principle)! The CLTK's code aims to be as transparent as possible, in order that as many contributors as possible can contribute. We cannot presume that language experts are also professional programmers. If a mid-level Pythonist cannot immediately see what a piece of code is supposed to do, it should be streamlined.
 * Read [The Elements of Python Style](https://github.com/amontalenti/elements-of-python-style).
 * Run [Pylint](https://www.pylint.org/) on all of the code you touch. We don't expect perfect scores, but hope for something above a 5.0/10.0. Install with `pip install pylint` and run with `$ pylint <path/to/your/module.py>`.
-* Keep it simple!
 * We use [Quantified code](https://www.quantifiedcode.com/app/project/ac803b087b1543e190dc31224dd7f4bf) to report problems of style (and more serious issues, too).
 
 ## Testing
