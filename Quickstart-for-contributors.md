@@ -1,4 +1,4 @@
-New contributors are welcome to the CLTK. Please do not be shy about [opening an issue](https://github.com/cltk/cltk/issues/new) with your project idea or [emailing the administrator](kyle@kyle-p-johnson.com).
+New contributors are welcome to the CLTK. Please do not be shy about [opening an issue](https://github.com/cltk/cltk/issues/new) with your project idea or [emailing the administrator](kyle@kyle-p-johnson.com). For more advanced details, see [CLTK code style and workflow](https://github.com/cltk/cltk/wiki/CLTK-code-style-and-workflow).
 
 # Learn Git basics
 Git is an essential coordination tool the CLTK Organization uses in several places, namely for source code and also corpus version control. The GitHub website offers many features which makes using Git easier. The following tools and tutorials are useful if you're brand new to this technology.
