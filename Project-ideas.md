@@ -7,4 +7,6 @@
 
 # Linguistic projects
 
+* **Make dependency grammar tagger for Greek and Latin.** [Dependency grammar](https://en.wikipedia.org/wiki/Dependency_grammar) is method of parsing the syntax of human sentences which is especially well suited to languages with non-fixed word order. This project will allow for valuable high-level insights into author stylistics and the development of languages over time. The steps involved are, basically: parse treebank data sets, run dependency grammar algorithm, and add the produced model to the language's respective model repository (`https://github.com/cltk/{language}_models_cltk`).
+
 * **Add corpora for a Classical language.** The CLTK relies on language specialists to identify and collect the best available data sets for a given language. While these corpora are usually text, they are also often tagged data (e.g., part of speech and syntax), lexica, word lists, etc.. See the CLTK wiki page on the relatively easy process of [adding corpora to the organization](https://github.com/cltk/cltk/wiki/How-to-add-a-corpus-to-the-CLTK).
