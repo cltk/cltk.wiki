@@ -27,6 +27,7 @@ The CLTK takes an inclusive attitude of what constitutes a 'Classical' language.
 * **Old English**: language of Beowulf and the Anglo-Saxon Chronicle with many divergent written dialects, but partially standardized in West Saxon form
 * **Old Bulgarian**: language of the First Bulgarian Empire during its Golden Age, 9th to 10th centuries
 * **Classical Georgian**: language of the Georgian Golden Age, 9th to 12th centuries
+* **Old Church Slavonic**: Slavic liturgical and literary language, 9th to 18th centuries
 * **Old East Slavic**: language of the Kievan Rus', 9th to 13th centuries
 * **Angkorian Old Khmer**: language of the Khmer Empire, 9th to 14th centuries
 * **New Persian**: language of classical Persian literature, 9th to present
