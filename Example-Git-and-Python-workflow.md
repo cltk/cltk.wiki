@@ -12,6 +12,6 @@
 1. run tests for modules you changed
 1. If tests are good, then checkout master (`git checkout master`)
 1. `git push origin master` (remember, this is to your fork)
-1. Through GitHub, make pull request (<https://github.com/<your_username>/cltk/pull/new/master>)
+1. Through GitHub, make pull request (<https://github.com/your_username/cltk/pull/new/master>)
 1. Once PR is made, the Travis CI build server checks all tests and Codecov runs a report on test coverage. The reports are available in the PR page and also emailed to admins.
 1. From there, an admin accepts or reject the PR
