@@ -4,7 +4,7 @@
 1. `pyvenv venv`  # 'venv' in .gitignore so won't get uploaded
 1. `source venv/bin/activate`
 1. `python setup.py install`
-1. `pip install -r dev-requirements.txt`  # for some nice extras
+1. `pip install jupyter ipython`  # optional but helpful for development
 1. `git branch feature-fix`  # make your own branch
 1. `git checkout feature-fix`
 1. write code and make commits as usual
