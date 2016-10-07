@@ -20,7 +20,6 @@ It is best practice to reach out the team before embarking on a fix, especially 
 * Write tests (`cltk/tests`). A minimal goal is to write at least one test for each new function.
 * Write docs (`docs`). Note that the template syntax here is reStructuredText, not Markdown
 * Run all tests (with `$ nosetests`) to confirm you didn't break anything.
-* Push to forked repo on GitHub.
-* Open pull request (`https://github.com/<your_github_username>/cltk/pull/new/master`)
+* To request that your code be added to the project, follow the steps in [Example Git and Python workflow](https://github.com/cltk/cltk/wiki/Example-Git-and-Python-workflow).
 
 CLTK admins will be notified when the pull request is made. Once the online build server has confirmed that all tests pass, the admin will decide whether to accept the pull request or send back for revisions.
