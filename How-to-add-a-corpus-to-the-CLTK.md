@@ -12,6 +12,7 @@ As an example, the following directions show how to add a Hebrew corpus.
 * In `corpora.py`, follow the examples at, e.g., `cltk/corpus/greek/corpora.py`. The format is a Python list of dictionaries, one for each corpus. For example, here is the dictionary entry for one particular Greek corpus:
 ``` python
     {'name': 'greek_text_perseus',
+     'origin': 'https://github.com/cltk/greek_text_perseus.git',
      'location': 'remote',
      'type': 'text'},
 ```
