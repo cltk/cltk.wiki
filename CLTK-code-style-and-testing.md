@@ -1,4 +1,4 @@
-Python is known for its clean style and readable syntax: "Simple is better than complex" ([The Zen of Python](https://www.python.org/dev/peps/pep-0020/)). With its goal of lowering the bar to NLP for Classical languages, the CLTK looks to this precept as a guiding principle.
+Python is known for its clean style and readable syntax: "Simple is better than complex" ([The Zen of Python](https://www.python.org/dev/peps/pep-0020/)). With its goal of lowering the bar to NLP for Classical languages, the CLTK looks to these precepts as guiding principles.
 
 What follow are practical, somewhat opinionated guidelines for contributors, should one have any uncertainty while contributing to the CLTK. For basic info about contributing, see the [Quickstart for contributors](https://github.com/cltk/cltk/wiki/Quickstart-for-contributors). For a detailed example of a Python/Git/GitHub workflow, see [Example Git and Python workflow](https://github.com/cltk/cltk/wiki/Example-Git-and-Python-workflow).
 
