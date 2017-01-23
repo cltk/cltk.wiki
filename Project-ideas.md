@@ -1,3 +1,5 @@
+If you are new to the CLTK, and are not currently using the project for your research, we ask that you first consider working on one of our [Beginners' exercises](https://github.com/cltk/cltk/wiki/Beginners'-exercises). Without a pressing use-case, outsiders to literature studies, linguistics, or NLP will likely not understand the nature and intention of the following projects.
+
 * **Extend CLTK core to new language.** Re–implement any CLTK functionality for a new Classical language (tokenizer, taggers, stopwords lists, etc). You will probably need to collect suitable corpora (see below). 
 
 * **Make good installation and use docs for SyntaxNet**
