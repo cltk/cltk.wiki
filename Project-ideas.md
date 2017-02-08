@@ -2,7 +2,7 @@ If you are new to the project and would like to contribute code, we ask that you
 
 # GSoC projects
 
-* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, taggers, stopwords lists, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. For a compelling GSoC application, you will need to demonstrate where you will find open source linguistic data (corpora, word lists, dictionaries, etc.) in order to accomplish your goals. This task is more about breadth (adding as much functionality as possible) instead of breadth (e.g., a novel solution to one particular problem).
+* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. For a compelling GSoC application, you will need to demonstrate where you will find open source linguistic data (corpora, word lists, dictionaries, etc.) in order to accomplish your goals. This task is more about breadth (adding as much functionality as possible) instead of breadth (e.g., a novel solution to one particular problem).
 
 * **New frontend functionality.** …
 
