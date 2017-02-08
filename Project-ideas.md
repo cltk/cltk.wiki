@@ -1,4 +1,4 @@
-If you are new to the project and would like to contribute code, we ask that you first consider working on one of our [Beginners' exercises](https://github.com/cltk/cltk/wiki/Beginners'-exercises), so as to get a feel for what NLP is and how we apply it to ancient languages.
+If you are new to the CLTK and would like to contribute code, we ask that you first consider working on one of our [Beginners' exercises](https://github.com/cltk/cltk/wiki/Beginners'-exercises), so as to get a feel for what NLP is and how we apply it to ancient languages.
 
 # GSoC projects
 
