@@ -13,6 +13,8 @@ The CLTK's in–development website, the Classical Language Archive, and API are
   * Incorporating and improving other linked-data related to the texts managed by the CLTK Archive, including hyperlinking cross-references to other passages, discovery of related passages using the CLTK text reuse module, lookups for dictionary definitions in languages other than latin, information retrieval, knowledge graphs, tagging part-of-speech and syntax parsing, and map and timeline integration
   * For the more, see the [Archive's code](https://github.com/cltk/cltk_frontend) and [API code](https://github.com/cltk/cltk_api_v2).
 
+* **Convert Coptic Scriptorium to Python.** The [Coptic Scriptorium](https://corpling.uis.georgetown.edu/coptic-nlp/) is a website for doing NLP with Coptic. Most of its code is written in Perl, however, so this task entails re-writing its algorithms in Python according to the CLTK's API. Repos for rewriting include [POS tagger and lemmatizer](https://github.com/CopticScriptorium/tagger-part-of-speech), [orthography normalizer](https://github.com/CopticScriptorium/normalizer), and [tokenizer](https://github.com/CopticScriptorium/tokenizers). You'll likely need to contact the author of this code for help, and you will surely need at least a beginner's understanding of Coptic.
+
 
 # Miscellaneous projects
 
