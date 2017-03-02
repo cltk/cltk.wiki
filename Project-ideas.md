@@ -2,7 +2,13 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 
 # GSoC projects
 
-* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. For a compelling GSoC application, you will need to demonstrate where you will find open source linguistic data (corpora, word lists, dictionaries, etc.) in order to accomplish your goals. This task is more about breadth (adding as much functionality as possible) instead of breadth (e.g., a novel solution to one particular problem).
+* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. This task is more about breadth (adding as much functionality as possible) instead of breadth (e.g., a novel solution to one particular problem). For a compelling GSoC application, you will need to demonstrate:
+  - what NLP functionality you will be able to add;
+  - the relative priorities of the new functionality;
+  - what kinds of software and algorithms you will be using;
+  - the linguistic or scholarly pedigree of your chosen software and algorithms;
+  - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
+  - for the data, how much preparation will be required.
 
 * **New frontend functionality.**
 The CLTK's in–development website, the Classical Language Archive, and API are an open platform onto which we can add new languages, texts, and NLP functionality. [See here](http://104.196.171.49) for its latest iteration. The website aims to to be a beautiful reading environment that is also useful for both teaching and scholarship of classical languages. The API aims to bring all of the CLTK's core functionality to the web and act as a text server for CLTK corpora. We are currently partnering with classical language educators and publications experts to assist in determining the best platform we can create for classrooms, researchers, and general public users.  We welcome projects which offer creative ideas of how to bring to life, including but not limited to the following list:
