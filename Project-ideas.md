@@ -2,6 +2,8 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 
 # GSoC projects
 
+*Note: Please our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.*
+
 * **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). For a compelling GSoC application, you will need to demonstrate:
   - what NLP functionality you will be able to add;
   - the relative priorities of the new functionality;
