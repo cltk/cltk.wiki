@@ -1,6 +1,6 @@
 # How to release software
 
-These instructions are only intended for the few people who need the responsibility of packaging and uploading new versions of the CLTK, for users' installation via the `pip` program.
+These instructions are only intended for the few people who have the responsibility of packaging and uploading new versions of the CLTK, for users' installation via the `pip` program.
 
 ## Gaining push access to PyPI
 
