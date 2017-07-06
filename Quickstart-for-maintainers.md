@@ -4,11 +4,11 @@ These instructions are only intended for the few people who have the responsibil
 
 ## Gaining push access to PyPI
 
-PyPI is website used by most open source Python projects. It is a repository which allows users to search for and download source code.
+PyPI is the website used by most open source Python projects. It is a repository which allows users to search for and download source code.
 
 1. [Register as new user](https://pypi.python.org/pypi?:action=register_form)
-1. Confirm confirmation email sent
-1. Contact one of CLTK PyPI Owners with your username. This Owner will add you as an Owner or Maintainer to the CLTK project on PyPI.
+1. Confirm your identity with the confirmation email sent
+1. Contact one of the CLTK PyPI Owners with your username. This Owner will add you as an Owner or Maintainer to the CLTK project on PyPI.
 
 ## Using `distutils`
 
