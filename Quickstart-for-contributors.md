@@ -36,4 +36,4 @@ The lifecycle of an idea is usually along the following lines:
 * Check style. It is strongly advised to use the Pylint linter on anything that you write, to make sure that it is reasonably "Pythonic". There is no minimum score requirement, but we generally like to see code with a score of 5 and above.
 * Write tests (`cltk/tests`). A minimal goal is to write at least one test for each new function.
 * Write docs (`docs`). Note that the template syntax here is reStructuredText, not Markdown.
-* Run all tests (with `$ nosetests`) to confirm you didn't break anything.
+* Run all tests (with `$ nosetests --no-skip --with-coverage --cover-package=cltk --with-doctest`) to confirm you didn't break anything.t
