@@ -12,19 +12,10 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
   - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
   - for the data, how much preparation will be required.
 
-* **New frontend functionality.**
-The CLTK's in–development website, the Classical Language Archive, and API are an open platform onto which we can add new languages, texts, and NLP functionality. [See here](http://104.196.171.49) for its latest iteration. The website aims to to be a beautiful reading environment that is also useful for both teaching and scholarship of classical languages. The API aims to bring all of the CLTK's core functionality to the web and act as a text server for CLTK corpora. We are currently partnering with classical language educators and publications experts to assist in determining the best platform we can create for classrooms, researchers, and general public users.  We welcome projects which offer creative ideas of how to bring to life, including but not limited to the following list:
-  * Converting all corpora managed by the CLTK to our standard JSON format
-  * Developing a system to allow a teacher to create lists of annotations to share with a class studying a work in the CLTK Archive
-  * Integrating current texts in the CLTK Archive with 3rd party resources such as Google Scholar, JSTOR, VIAF, or DBpedia
-  * Joining a translation of a work with the original text semantically: we currently have the ability to show a translation of a given work in the CLTK Archive next to the work in the original language, but for the next round of updates, we need to approximate as much as possible which paragraphs/lines from the translation match with which paragraphs/lines from the original.
-  * Incorporating and improving other linked-data related to the texts managed by the CLTK Archive, including hyperlinking cross-references to other passages, discovery of related passages using the CLTK text reuse module, lookups for dictionary definitions in languages other than latin, information retrieval, knowledge graphs, tagging part-of-speech and syntax parsing, and map and timeline integration
-  * For the more, see the [Archive's code](https://github.com/cltk/cltk_frontend) and [API code](https://github.com/cltk/cltk_api_v2).
+# Miscellaneous projects
+
 
 * **Convert Coptic Scriptorium to Python.** The [Coptic Scriptorium](https://corpling.uis.georgetown.edu/coptic-nlp/) is a website for doing NLP with Coptic. Most of its code is written in Perl, however, so this task entails re-writing its algorithms in Python according to the CLTK's API. Repos for rewriting include [POS tagger and lemmatizer](https://github.com/CopticScriptorium/tagger-part-of-speech), [orthography normalizer](https://github.com/CopticScriptorium/normalizer), and [tokenizer](https://github.com/CopticScriptorium/tokenizers). You'll likely need to contact the author of this code for help, and you will surely need at least a beginner's understanding of Coptic.
-
-
-# Miscellaneous projects
 
 * **Make good installation and use docs for SyntaxNet.** SyntaxNet is not a CLTK project, however [some of the pre-built models](https://github.com/tensorflow/models/blob/master/syntaxnet/universal.md) are for ancient languages. Write very easy-to-follow installation docs for Mac and latest Ubuntu. Also give examples of how to use its API with examples that a real researcher might be interested in.
 
@@ -34,6 +25,15 @@ The CLTK's in–development website, the Classical Language Archive, and API are
 
 
 # Completed
+
+* ~~**New frontend functionality.**
+The CLTK's in–development website, the Classical Language Archive, and API are an open platform onto which we can add new languages, texts, and NLP functionality. [See here](http://104.196.171.49) for its latest iteration. The website aims to to be a beautiful reading environment that is also useful for both teaching and scholarship of classical languages. The API aims to bring all of the CLTK's core functionality to the web and act as a text server for CLTK corpora. We are currently partnering with classical language educators and publications experts to assist in determining the best platform we can create for classrooms, researchers, and general public users.  We welcome projects which offer creative ideas of how to bring to life, including but not limited to the following list:~~
+  * Converting all corpora managed by the CLTK to our standard JSON format
+  * Developing a system to allow a teacher to create lists of annotations to share with a class studying a work in the CLTK Archive
+  * Integrating current texts in the CLTK Archive with 3rd party resources such as Google Scholar, JSTOR, VIAF, or DBpedia
+  * Joining a translation of a work with the original text semantically: we currently have the ability to show a translation of a given work in the CLTK Archive next to the work in the original language, but for the next round of updates, we need to approximate as much as possible which paragraphs/lines from the translation match with which paragraphs/lines from the original.
+  * Incorporating and improving other linked-data related to the texts managed by the CLTK Archive, including hyperlinking cross-references to other passages, discovery of related passages using the CLTK text reuse module, lookups for dictionary definitions in languages other than latin, information retrieval, knowledge graphs, tagging part-of-speech and syntax parsing, and map and timeline integration
+  * For the more, see the [Archive's code](https://github.com/cltk/cltk_frontend) and [API code](https://github.com/cltk/cltk_api_v2).
 
 * ~~**Get Latin macronizer to compile, add to prosody module.** This work could be close to done, just needs someone versed in C to get the legacy C application to build with Clang (Mac) and GCC (Linux). See [this ticket](https://github.com/cltk/cltk/issues/116) for details about making it work. [The macronizer](https://github.com/kylepjohnson/latin-macronizer) is not a goal in and of itself, but putting it in a pipeline which macronizes incoming strings and feeds its output into [the prosody scanner](https://github.com/cltk/cltk/blob/master/cltk/prosody/latin/scanner.py) ([docs here](http://docs.cltk.org/en/latest/latin.html#prosody-scanning)). As with the "Improve part–of–speech tagger" task (below), this code will need to be automatically importable, build-able, and runnable all from within the CLTK, as has been done with the TLGU. Other POS–based approaches are welcome for this, too. It's conceivable that the original macronizer should be rewritten entirely in Python, or that the macronizing logic could be built to leverage another POS tagger (such as the CLTK's).~~
 
