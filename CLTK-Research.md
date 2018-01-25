@@ -10,9 +10,8 @@ _This is a placeholder page dedicated to research by/on/about the Classical Lang
 
 # Projects using the CLTK
 
-- (forthcoming)
+- EVQ: Electronic Version of the Quran http://evq.archimedes.digital
 
 # Publications about the CLTK
 
 - (forthcoming)
-
