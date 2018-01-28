@@ -4,13 +4,16 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 
 *Note: Please our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.*
 
-* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). For a compelling GSoC application, you will need to demonstrate:
+* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. However, we are open to any language on our [List of Classical Languages](https://github.com/cltk/cltk/wiki/List-of-Classical-languages). This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). Your GSoC application will be judged on how you demonstrate the following:
   - what NLP functionality you will be able to add;
   - the relative priorities of the new functionality;
   - what kinds of software and algorithms you will be using;
   - the linguistic or scholarly pedigree of your chosen software and algorithms;
   - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
   - for the data, how much preparation will be required.
+
+Concerning this last point, please remember that GSoC is about code, not data cleaning. We are not able to accept otherwise brilliant applications that also requires 6 weeks of data annotation or cleanup. If you believe you are able to do your data prep during application period or Community Bonding period, please explain that.
+
 
 # Miscellaneous projects
 
