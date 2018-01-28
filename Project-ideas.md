@@ -15,8 +15,10 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 Concerning this last point, please remember that GSoC is about code, not data cleaning. We are not able to accept otherwise brilliant applications that also requires 6 weeks of data annotation or cleanup. If you believe you are able to do your data prep during application period or Community Bonding period, please explain that.
 
 
-# Miscellaneous projects
+* **Write extension to Draft.js.** For an example of what we are trying to create, see the annotation "layers" on the right-hand side of a page from the [Eighteenth-Century Poetry Archive](http://www.eighteenthcenturypoetry.org/works/o4029-w0040.shtml#analysis). This year's project builds off two previous summers' work to (2016, "Develop JavaScript frontend and Python backend to CLTK webapp") and (2017, "New frontend functionality"; see below for both).  The first summer built a reusable framework for Classical texts and the second created a reusable annotation library for linguistic analysis. We are looking to consolidate this past work into a reusable package which allows for users to arbitrarily annotate "layers" (e.g.., semantic, syntactic, morphological) with arbitrary metadata. For the CLTK, the Draft.js library allows one to visualize complex text and metadata relationships which can be leveraged for visualizing NLP annotations from the CLTK core functionality. However, looking beyond the needs of the CLTK, by the end of the summer, we expect that your code will be published on npm as a fully abstracted library, ready for use by anyone using any kind of text and in any language.
 
+
+# Miscellaneous projects
 
 * **Convert Coptic Scriptorium to Python.** The [Coptic Scriptorium](https://corpling.uis.georgetown.edu/coptic-nlp/) is a website for doing NLP with Coptic. Most of its code is written in Perl, however, so this task entails re-writing its algorithms in Python according to the CLTK's API. Repos for rewriting include [POS tagger and lemmatizer](https://github.com/CopticScriptorium/tagger-part-of-speech), [orthography normalizer](https://github.com/CopticScriptorium/normalizer), and [tokenizer](https://github.com/CopticScriptorium/tokenizers). You'll likely need to contact the author of this code for help, and you will surely need at least a beginner's understanding of Coptic.
 
