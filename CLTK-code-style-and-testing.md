@@ -6,7 +6,6 @@ What follow are practical, somewhat opinionated guidelines for contributors, sho
 * [Keep it simple](https://en.wikipedia.org/wiki/KISS_principle)! The CLTK's code base needs to be welcoming to outsiders, in order that as many contributors as possible can contribute. We cannot presume that language experts are also professional programmers. If an intermediate Pythonist cannot immediately grok what a piece of code is supposed to do, please consider refactoring.
 * Refer to [The Elements of Python Style](https://github.com/amontalenti/elements-of-python-style).
 * Run [Pylint](https://www.pylint.org/) on all of the code you touch. We don't expect perfect scores, but hope for something above a 5.0/10.0. Install with `pip install pylint` and run with `$ pylint <path/to/your/module.py>`.
-* We use [Quantified code](https://www.quantifiedcode.com/app/project/ac803b087b1543e190dc31224dd7f4bf) to report problems of style (and more serious issues, too).
 
 ## Testing
 Code coverage is the percentage of code that is tested in a unit test. Unit tests are critical to a project like the CLTK, because there are a sizable number of contributors, which means increased opportunities for accidentally breaking someone else's code.
