@@ -18,6 +18,8 @@ The following are the currently available projects for GSoC:
 
 # Miscellaneous projects
 
+For currently available tasks, see our Issues page.
+
 # Completed
 
 * ~~**New frontend functionality.**
