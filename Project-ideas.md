@@ -4,7 +4,7 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 
 If you are applying to do a project with us, through the Google Summer of Code (GSoC), then please take note of these two important pages:
 1. Use our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.
-2. Before contacting the team about a GSoC project proposal, it is mandatory to read the following blog post and answer its six question: <http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html>.
+2. Before contacting the team about a GSoC project proposal, it is mandatory to read the following blog post and answer its six question: ["On under-resourced languages and the CLTK"](http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html).
 
 The following are the currently available projects for GSoC:
 
