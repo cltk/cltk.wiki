@@ -2,11 +2,13 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 
 # GSoC projects
 
-If you are applying to do a project with us, through the Google Summer of Code (GSoC), then please take note of these two important pages:
-1. Use our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.
-2. Before contacting the team about a GSoC project proposal, it is mandatory to read the following blog post and answer its six question: ["On under-resourced languages and the CLTK"](http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html).
+For those applying to do a project with us, through the Google Summer of Code (GSoC), please take note of these important points:
+1. Before contacting the team about a GSoC project proposal, it is mandatory to read the following blog post and answer its six question: ["On under-resourced languages and the CLTK"](http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html).
+2. Use our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.
+3. Communicate with the project's admin on [gitter.im](https://gitter.im/cltk/cltk) with questions. The more informed your question, the better your answer will be. If you application is ready for review, a
+4. For GSoC 2019, we are not encouraging applicants to make small code contributions, but instead to use this time to learn about the CLTK and make excellent proposals.
 
-The following are the currently available projects for GSoC:
+For 2019, this is the only available project type, thought it can be done for multiple languages:
 
 * **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. However, we are open to any language on our [List of Classical Languages](https://github.com/cltk/cltk/wiki/List-of-Classical-languages). This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). Your GSoC application will be judged on how you demonstrate the following:
   - what NLP functionality you will be able to add;
@@ -14,7 +16,7 @@ The following are the currently available projects for GSoC:
   - what kinds of software and algorithms you will be using;
   - the linguistic or scholarly pedigree of your chosen software and algorithms;
   - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
-  - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data cleaning. We are not able to accept otherwise brilliant applications that also requires 6 weeks of data annotation or cleanup. If you believe you are able to do your data prep during application period or Community Bonding period, please explain that.
+  - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data cleaning. We are not able to accept an otherwise brilliant application that also requires 6 weeks of data annotation or cleanup. If you believe you are able to do your data prep during application period or Community Bonding period, please explain that.
 
 # Miscellaneous projects
 
