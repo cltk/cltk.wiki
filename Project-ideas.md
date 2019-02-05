@@ -17,6 +17,8 @@ For those applying to do a project with us, through the Google Summer of Code (G
   - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
   - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data preparation. We are not able to accept an otherwise brilliant application that also requires weeks of data annotation or cleanup. If you believe you are able to do necessary data preparation during application period or Community Bonding period, please explain that.
 
+* **Extending Akkadian Corpora for NLP tools.** This project would seek to massively expand our current set of normalized Akkadian within the CLTK to allow for the development of significant NLP tools beyond the existing capabilities of the project. Borrowing heavily from the Open Richly Annotated Cuneiform Corpus, this project would bring their substantial amounts of tagged and processed texts into the CLTK system. Once operational this dataset will assist in the further development of a Part of Speech tagger for Akkadian.
+
 # Miscellaneous projects
 
 For currently available tasks, see our Issues page.
