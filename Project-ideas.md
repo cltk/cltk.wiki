@@ -3,20 +3,19 @@ If you are new to the CLTK and NLP, and would like to contribute code, we ask th
 # GSoC projects
 
 For those applying to do a project with us, through the Google Summer of Code (GSoC), please take note of these important points:
-1. Before contacting the team about a GSoC project proposal, it is mandatory to read the following blog post and answer its six question: ["On under-resourced languages and the CLTK"](http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html).
-2. Use our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.
-3. Communicate with the project's admin on [gitter.im](https://gitter.im/cltk/cltk) with questions. The more informed your question, the better your answer will be. If you application is ready for review, a
-4. For GSoC 2019, we are not encouraging applicants to make small code contributions, but instead to use this time to learn about the CLTK and make excellent proposals.
+1. The add-a-language project will be appropriate for most applicants. Normally we expect that you focus on only one language, unless you will be working on a family of closely related languages.
+1. Before contacting the team about a GSoC project proposal, it is essential to read the following blog post and answer its six question: ["On under-resourced languages and the CLTK"](http://cltk.org/blog/2018/12/30/under-resourced-languages-cltk.html).
+1. Communicate with the project's admins on [gitter.im/cltk/cltk](https://gitter.im/cltk/cltk) with considered questions or to request a review of your proposal. If your application essay is deemed ready for review, it will be forwarded to a potential Mentor.
+1. For GSoC 2019, we are not encouraging applicants to make small code contributions, but instead to use this time to learn about the CLTK and make excellent proposals. Most importantly, we want our applicants to do research in order to discover available data sources, by which they will add NLP functionality.
+1. Use our [GSoC proposal template](https://github.com/cltk/cltk/wiki/GSoC-proposal-template) when writing your application.
 
-For 2019, this is the only available project type, thought it can be done for multiple languages:
-
-* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. However, we are open to any language on our [List of Classical Languages](https://github.com/cltk/cltk/wiki/List-of-Classical-languages). This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). Your GSoC application will be judged on how you demonstrate the following:
+* **Extend CLTK core to new language.** Implement NLP functionality (tokenizer, POS taggers, stopwords, stemmer/lemmatizer, etc.) for a major Classical language, among which we non-exclusively consider Sanskrit, Classical Chinese, Old/Middle English, Classical Arabic, and Biblical Hebrew to be the most notable, due to their large surviving texts and currently available digital resources. However, we are open to any language on our [List of Classical Languages](https://github.com/cltk/cltk/wiki/List-of-Classical-languages). This task is more about breadth (adding as much functionality as possible) instead of depth (e.g., a novel solution to one particular problem). Your GSoC application will be judged on how you demonstrate the following:
   - what NLP functionality you will be able to add;
   - the relative priorities of the new functionality;
   - what kinds of software and algorithms you will be using;
   - the linguistic or scholarly pedigree of your chosen software and algorithms;
   - what open source linguistic data (corpora, word lists, dictionaries, etc.) you will use to accomplish your goals;
-  - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data cleaning. We are not able to accept an otherwise brilliant application that also requires 6 weeks of data annotation or cleanup. If you believe you are able to do your data prep during application period or Community Bonding period, please explain that.
+  - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data preparation. We are not able to accept an otherwise brilliant application that also requires weeks of data annotation or cleanup. If you believe you are able to do necessary data preparation during application period or Community Bonding period, please explain that.
 
 # Miscellaneous projects
 
