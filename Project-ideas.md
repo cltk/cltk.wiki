@@ -18,6 +18,11 @@ For those applying to do a project with us, through the Google Summer of Code (G
   - for the data, how much preparation will be required. Concerning this last point, please remember that GSoC is about code, not data preparation. We are not able to accept an otherwise brilliant application that also requires weeks of data annotation or cleanup. If you believe you are able to do necessary data preparation during application period or Community Bonding period, please explain that.
 
 * **Extending Akkadian Corpora for NLP tools.** This project would seek to massively expand our current set of normalized Akkadian within the CLTK to allow for the development of significant NLP tools beyond the existing capabilities of the project. Borrowing heavily from the [Open Richly Annotated Cuneiform Corpus](http://oracc.museum.upenn.edu/), this project would bring their substantial amounts of tagged and processed texts into the CLTK system. Once operational this dataset will assist in the further development of a Part of Speech tagger for Akkadian.
+The initial goal of the project would be to create a corpus pipeline for accessing the rich ORACC dataset, this interface would provide a variety of outputs depending on the need of the user.  Once this is completed if there is time left in the internship the student could begin to tackle leveraging the tagged and normalized data to flesh out the existing NLP tools for Akkadian (http://docs.cltk.org/en/latest/akkadian.html).
+Your GSoC application should include:
+  - Proof of familiarity with the source material, you don't need to know Akkadian but you should understand why it's important and the general idea of how the textual data is structured.
+  - Ideas about output and interface for a corpus, how does the CLTK expect to use a corpus, what might be useful for researchers who are interested in using the corpus programmatically.
+  - Suggestions for using the corpus to increase our NLP coverage, what can a tagged dataset provide for us?
 
 # Miscellaneous projects
 
