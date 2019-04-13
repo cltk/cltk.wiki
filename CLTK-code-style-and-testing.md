@@ -12,5 +12,5 @@ Code coverage is the percentage of code that is tested in a unit test. Unit test
 
 * Basic rule for contributors: Write at least one test for every new function you create. See the [cltk/tests](https://github.com/cltk/cltk/tree/master/cltk/tests) directory for examples. Every top-level directory (`stem`, `stop`, etc.) has a module for their respective tests (`test_stem.py`, `test_stop.py`, etc.). Also remember that every unit test function name must start with `test_`.
 * Test with [Nose](https://nose.readthedocs.org/en/latest/). Install with `pip install nose` and run with `$ nosetests`. This will produce statistics about what of your code needs tests written.
-* We use two websites, [Codecov](https://codecov.io/github/cltk/cltk?branch=master) and [Coveralls](https://coveralls.io/github/kylepjohnson/cltk) which integrate with GitHub and report coverage statistics in an approachable way.
+* We use [Codecov](https://codecov.io/github/cltk/cltk?branch=master) to report coverage statistics to our code base and pull requests.
 * [Travis CI](https://travis-ci.org/cltk/cltk) is a build server which automatically runs tests upon every commit to the CLTK. If you have branched the CLTK and plan on making multiple contributions, we recommend getting a free account and testing your branch on it. All tests must pass before any pull request is accepted.
