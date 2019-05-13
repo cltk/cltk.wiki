@@ -2,16 +2,16 @@ _This is a placeholder page dedicated to research by/on/about the Classical Lang
 
 ## CLTK Publications
 
-- (forthcoming)
+- Burns, P. J. Forthcoming. "Building a Text Analysis Pipeline for Classical Languages," in Berti, M., ed., *Digital Classical Philology*. DeGruyter.
 
-## Publications using the CLTK
+## Publications about CLTK
 
-- (forthcoming)
+- Burns, P. J. 2018. “Creating Stoplists for Historical Languages,” *Digital Classics Online* 4(2) [doi:10.11588/dco.2018.2.52124](https://doi.org/10.11588/dco.2018.2.52124)
 
-## Projects using the CLTK
+## Projects using CLTK
 
 - EVQ: Electronic Version of the Quran http://evq.archimedes.digital
 
-## Publications about the CLTK
+## Publications using CLTK
 
 - (forthcoming)
